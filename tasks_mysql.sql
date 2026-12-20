@@ -79,9 +79,9 @@ SELECT name FROM types ORDER BY name;
 SELECT * FROM rooms ORDER BY seats DESC LIMIT 2;
 
 -- 5. Пользователи, родившиеся после 1985, по дате рождения
-SELECT fio, birth FROM users
-WHERE YEAR(birth) > 1985
-ORDER BY birth;
+SELECT fio, b_day FROM users
+WHERE YEAR(b_day) > 1985
+ORDER BY b_day;
 
 -- 6. Тип и количество помещений этого типа
 SELECT name, COUNT(rooms.id) FROM types
